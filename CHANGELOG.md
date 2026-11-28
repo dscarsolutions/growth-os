@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 2026-11-28
+- Test fix: the ledger-lint "outside git" test now copies its fixture out of the repository, so it passes in CI. No change to method content.
+
 ## 1.0.0 — 2026-11-28
 First release.
 - Discovery protocol D0–D7 with ten interview modules, classification, asset audit, baseline and activation matrix.
