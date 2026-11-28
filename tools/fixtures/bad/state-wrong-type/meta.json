@@ -1,0 +1,11 @@
+{
+  "check": "state-evidence",
+  "description": "A reviewed row carries evidence type \"file\" instead of \"review\".",
+  "patches": [
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "| review | evidence/artefacts/review-1.md",
+      "replace": "| file | evidence/artefacts/review-1.md"
+    }
+  ]
+}

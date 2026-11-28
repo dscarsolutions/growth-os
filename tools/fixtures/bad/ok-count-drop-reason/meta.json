@@ -1,0 +1,16 @@
+{
+  "check": null,
+  "description": "A lower test count is allowed when the Notes give a reason.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "find": "# tests 12\n# suites 0\n# pass 12",
+      "replace": "# tests 8\n# suites 0\n# pass 8"
+    },
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "Run 2, re-run after fixes",
+      "replace": "Run 2; reason: removed 4 duplicate tests"
+    }
+  ]
+}

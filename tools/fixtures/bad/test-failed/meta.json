@@ -1,0 +1,11 @@
+{
+  "check": "test-integrity",
+  "description": "The latest report has a failed test.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "find": "# pass 12\n# fail 0",
+      "replace": "# pass 11\n# fail 1"
+    }
+  ]
+}

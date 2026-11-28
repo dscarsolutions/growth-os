@@ -1,0 +1,11 @@
+{
+  "check": "ledger-id",
+  "description": "IDs skip a number.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| DEC-0006 |",
+      "replace": "| DEC-0008 |"
+    }
+  ]
+}

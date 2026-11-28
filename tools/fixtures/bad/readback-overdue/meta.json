@@ -1,0 +1,11 @@
+{
+  "check": "readback-overdue",
+  "description": "A live brief window ended and no read-back exists.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/BRIEF.md",
+      "find": "window_end: 2026-12-09",
+      "replace": "window_end: 2026-11-26"
+    }
+  ]
+}

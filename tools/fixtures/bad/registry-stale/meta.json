@@ -1,0 +1,11 @@
+{
+  "check": "registry-stale",
+  "description": "An automation marked on was reconciled 18 days ago.",
+  "patches": [
+    {
+      "file": "knowledge/automation-registry.md",
+      "find": "| on | 2026-11-24 |",
+      "replace": "| on | 2026-11-10 |"
+    }
+  ]
+}

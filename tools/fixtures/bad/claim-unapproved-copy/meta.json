@@ -1,0 +1,11 @@
+{
+  "check": null,
+  "warn": "claim-check",
+  "description": "Change copy contains a rating claim that is not approved (WARNING only).",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/copy.md",
+      "append": "Rated 4.9 stars by customers.\n"
+    }
+  ]
+}

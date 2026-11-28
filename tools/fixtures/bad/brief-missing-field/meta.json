@@ -1,0 +1,11 @@
+{
+  "check": "brief",
+  "description": "A brief has no rollback.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/BRIEF.md",
+      "find": "rollback: restore the previous banner text from commit a1b2c3d4 parent\n",
+      "replace": ""
+    }
+  ]
+}

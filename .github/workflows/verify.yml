@@ -1,0 +1,25 @@
+name: verify
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests (0 failed, 0 skipped, 0 todo)
+        run: |
+          set -o pipefail
+          node --test --test-reporter=tap "**/*.test.mjs" 2>&1 | tee test-output.txt
+          if grep -E '^# (fail|skipped|todo|cancelled) [1-9]' test-output.txt; then echo "Failed, skipped, todo or cancelled tests found"; exit 1; fi
+          grep -E '^# pass [1-9]' test-output.txt
+      - name: Framework completeness
+        run: node tools/framework-check.mjs
+      - name: Privacy guard
+        run: node tools/privacy-guard.mjs .

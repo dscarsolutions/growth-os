@@ -1,0 +1,11 @@
+{
+  "check": "project-stale",
+  "description": "PROJECT.md was last updated long ago.",
+  "patches": [
+    {
+      "file": "projects/PRJ-001-launch-store/PROJECT.md",
+      "find": "updated: 2026-11-25T09:00Z",
+      "replace": "updated: 2026-10-01T09:00Z"
+    }
+  ]
+}

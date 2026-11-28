@@ -1,0 +1,8 @@
+# Instance path: .growth-os/privacy-allow.txt
+# The only phone numbers, emails and domains the privacy guard will accept in this repository.
+# One entry per line. Add only the business's OWN public contact details, after the founder
+# confirms they are public. Never add a customer's details or a private number.
+# Lines starting with # are comments. Example lines (delete and replace at D0):
+# phone: 555-0100
+# email: hello@example.com
+# domain: example.com

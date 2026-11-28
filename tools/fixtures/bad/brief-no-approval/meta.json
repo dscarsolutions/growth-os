@@ -1,0 +1,11 @@
+{
+  "check": "brief",
+  "description": "A live brief has an empty approval.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/BRIEF.md",
+      "find": "approval: DEC-0003",
+      "replace": "approval:"
+    }
+  ]
+}

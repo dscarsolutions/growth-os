@@ -1,0 +1,11 @@
+{
+  "check": "ledger-structure",
+  "description": "The Missed log section is missing.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "\n## Missed log\n| ID | Date (UTC) | Type | Statement | Scope | Expires | Source | Status |\n|---|---|---|---|---|---|---|---|\n",
+      "replace": ""
+    }
+  ]
+}

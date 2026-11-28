@@ -1,0 +1,12 @@
+{
+  "check": "ledger-append",
+  "git": true,
+  "description": "A ledger row was edited after it was committed.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "by 2027-02-28. | store launch",
+      "replace": "by 2027-03-31. | store launch"
+    }
+  ]
+}

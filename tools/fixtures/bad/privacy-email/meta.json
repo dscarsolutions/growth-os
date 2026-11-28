@@ -1,0 +1,10 @@
+{
+  "check": "privacy",
+  "description": "A personal email address that is not on the allow-list.",
+  "patches": [
+    {
+      "file": "inbox/idea.md",
+      "create": "# Idea\n\nAsk owner{{AT}}acme-widgets.net about the supplier.\n"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "check": "test-integrity",
+  "description": "Notes cite a DEC that is not in the ledger.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "find": "# pass 12\n# fail 0\n# cancelled 0\n# skipped 0",
+      "replace": "# pass 11\n# fail 0\n# cancelled 0\n# skipped 1"
+    },
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "Run 2, re-run after fixes",
+      "replace": "Run 2, skip approved in DEC-0099"
+    }
+  ]
+}

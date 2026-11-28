@@ -1,0 +1,10 @@
+{
+  "check": "instance-structure",
+  "description": "A required file is missing.",
+  "patches": [
+    {
+      "file": "knowledge/claims.md",
+      "delete": true
+    }
+  ]
+}

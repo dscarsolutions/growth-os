@@ -1,0 +1,11 @@
+{
+  "check": "state-evidence",
+  "description": "A checked stage cites an EV row that claims a different state.",
+  "patches": [
+    {
+      "file": "projects/PRJ-001-launch-store/PROJECT.md",
+      "find": "- [x] tested — EV-0004",
+      "replace": "- [x] tested — EV-0002"
+    }
+  ]
+}

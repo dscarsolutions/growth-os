@@ -1,0 +1,11 @@
+{
+  "check": "metrics",
+  "description": "not-measured without a fix date.",
+  "patches": [
+    {
+      "file": "metrics/readings.csv",
+      "find": "form not tracked yet; fix by 2026-12-05",
+      "replace": "form not tracked yet"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "check": null,
+  "description": "A skipped test is allowed when the EV Notes cite a current approval DEC.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "find": "# pass 12\n# fail 0\n# cancelled 0\n# skipped 0",
+      "replace": "# pass 11\n# fail 0\n# cancelled 0\n# skipped 1"
+    },
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "Run 2, re-run after fixes",
+      "replace": "Run 2, one skip approved in DEC-0005"
+    }
+  ]
+}

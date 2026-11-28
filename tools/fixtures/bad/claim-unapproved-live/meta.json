@@ -1,0 +1,11 @@
+{
+  "check": null,
+  "warn": "claim-check",
+  "description": "A live-check record contains superlative, percentage and material claims that are not approved claims (WARNING only).",
+  "patches": [
+    {
+      "file": "evidence/live/home-2026-11-25.md",
+      "append": "\nWe are the best fabric brand, with 100% sturdy stitching.\n"
+    }
+  ]
+}

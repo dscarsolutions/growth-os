@@ -1,0 +1,12 @@
+{
+  "check": "ledger-append",
+  "git": true,
+  "description": "A ledger row was deleted (and the sequence closed up is not needed: the gap is also an error).",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| DEC-0006 | 2026-11-01 | authority | NEVER: change prices or spend money without the founder. | price.change, spend.* | standing | projects/PRJ-001-launch-store/log/2026-11-01.md | current |\n",
+      "replace": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "check": "never-say",
+  "description": "A never-say term in change copy.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/copy.md",
+      "write": "Sustainable cotton, free returns.\n"
+    }
+  ]
+}

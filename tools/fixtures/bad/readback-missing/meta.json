@@ -1,0 +1,10 @@
+{
+  "check": "brief",
+  "description": "A closed brief has no READBACK.md.",
+  "patches": [
+    {
+      "file": "changes/CHG-0002-footer-text/READBACK.md",
+      "delete": true
+    }
+  ]
+}

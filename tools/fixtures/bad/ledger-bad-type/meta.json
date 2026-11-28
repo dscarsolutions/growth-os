@@ -1,0 +1,11 @@
+{
+  "check": "ledger-type",
+  "description": "A Type value that does not exist.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| decision | Approve CHG-0001",
+      "replace": "| decison | Approve CHG-0001"
+    }
+  ]
+}

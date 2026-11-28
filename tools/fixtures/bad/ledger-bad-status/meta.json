@@ -1,0 +1,11 @@
+{
+  "check": "ledger-status",
+  "description": "Superseded by a DEC that does not exist.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "standing | projects/PRJ-001-launch-store/log/2026-11-01.md | current |\n\n## Permissions",
+      "replace": "standing | projects/PRJ-001-launch-store/log/2026-11-01.md | superseded by DEC-0099 |\n\n## Permissions"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "check": "ledger-permission",
+  "description": "A permission without a Source.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| 2026-12-08 | projects/PRJ-001-launch-store/log/2026-11-24.md | current |",
+      "replace": "| 2026-12-08 | - | current |"
+    }
+  ]
+}

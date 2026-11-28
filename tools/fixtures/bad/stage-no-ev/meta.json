@@ -1,0 +1,11 @@
+{
+  "check": "state-evidence",
+  "description": "A checked stage cites no EV row.",
+  "patches": [
+    {
+      "file": "projects/PRJ-001-launch-store/PROJECT.md",
+      "find": "- [x] built — EV-0002",
+      "replace": "- [x] built"
+    }
+  ]
+}

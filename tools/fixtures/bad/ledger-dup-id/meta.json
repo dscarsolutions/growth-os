@@ -1,0 +1,11 @@
+{
+  "check": "ledger-id",
+  "description": "Two rows share an ID.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| DEC-0004 | 2026-11-24 | permission",
+      "replace": "| DEC-0003 | 2026-11-24 | permission"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "check": "ledger-permission-expired",
+  "description": "A permission past its expiry is still current.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| email.transactional | 2026-12-08 |",
+      "replace": "| email.transactional | 2026-11-27 |"
+    }
+  ]
+}

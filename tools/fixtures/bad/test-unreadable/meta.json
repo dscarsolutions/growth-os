@@ -1,0 +1,10 @@
+{
+  "check": "test-integrity",
+  "description": "The report has no counts.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "write": "all good, trust me\n"
+    }
+  ]
+}

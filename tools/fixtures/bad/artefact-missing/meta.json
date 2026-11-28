@@ -1,0 +1,11 @@
+{
+  "check": "artefact-missing",
+  "description": "An EV row points to a file that does not exist.",
+  "patches": [
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "evidence/artefacts/brief-launch.md",
+      "replace": "evidence/artefacts/nope.md"
+    }
+  ]
+}

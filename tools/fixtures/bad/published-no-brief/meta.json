@@ -1,0 +1,11 @@
+{
+  "check": "published-no-brief",
+  "description": "A published row names no brief and is not in UNMEASURED.md.",
+  "patches": [
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "| CHG-0001 homepage banner | published |",
+      "replace": "| Homepage hero image | published |"
+    }
+  ]
+}

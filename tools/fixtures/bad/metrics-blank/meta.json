@@ -1,0 +1,10 @@
+{
+  "check": "metrics",
+  "description": "A blank value.",
+  "patches": [
+    {
+      "file": "metrics/readings.csv",
+      "append": "2026-11-22,orders,,store export,\n"
+    }
+  ]
+}

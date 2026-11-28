@@ -1,0 +1,4 @@
+# Public contact details of the business (synthetic).
+hello@kestrel.example.com
+555-0100
+kestrel.example.com

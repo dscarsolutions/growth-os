@@ -1,0 +1,10 @@
+{
+  "check": "privacy",
+  "description": "A key is written in plain text.",
+  "patches": [
+    {
+      "file": "knowledge/notes.md",
+      "create": "# Notes\n\napi_key = \"abcd1234efgh5678wxyz\"\n"
+    }
+  ]
+}

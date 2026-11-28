@@ -1,0 +1,11 @@
+{
+  "check": "never-say",
+  "description": "A never-say term in a live-check record.",
+  "patches": [
+    {
+      "file": "evidence/live/home-2026-11-25.md",
+      "find": "Free returns within 30 days\".",
+      "replace": "Free returns within 30 days\". Our fabrics are sustainable."
+    }
+  ]
+}

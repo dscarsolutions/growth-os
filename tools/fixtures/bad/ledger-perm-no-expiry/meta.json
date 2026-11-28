@@ -1,0 +1,11 @@
+{
+  "check": "ledger-permission",
+  "description": "A permission without an Expires value.",
+  "patches": [
+    {
+      "file": "memory/DECISIONS.md",
+      "find": "| email.transactional | 2026-12-08 |",
+      "replace": "| email.transactional | - |"
+    }
+  ]
+}

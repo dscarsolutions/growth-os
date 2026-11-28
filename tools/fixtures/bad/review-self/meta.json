@@ -1,0 +1,11 @@
+{
+  "check": "review-independence",
+  "description": "Reviewer is the same as the author.",
+  "patches": [
+    {
+      "file": "evidence/EVIDENCE.md",
+      "find": "| builder-ai | reviewer-ai | Fresh-context",
+      "replace": "| builder-ai | builder-ai | Fresh-context"
+    }
+  ]
+}

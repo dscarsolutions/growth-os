@@ -1,0 +1,10 @@
+{
+  "check": "metrics",
+  "description": "Zero written for a metric that was not measured.",
+  "patches": [
+    {
+      "file": "metrics/readings.csv",
+      "append": "2026-11-22,orders,0,store export,not measured yet\n"
+    }
+  ]
+}

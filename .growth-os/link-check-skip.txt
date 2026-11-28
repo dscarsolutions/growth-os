@@ -1,0 +1,2 @@
+# Private repository: returns 404 to anonymous requests.
+https://github.com/dscarsolutions/growth-os

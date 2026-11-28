@@ -1,0 +1,10 @@
+{
+  "check": "brief-overlap",
+  "description": "Two live briefs on one asset with overlapping windows.",
+  "patches": [
+    {
+      "file": "changes/CHG-0003-banner-colour/BRIEF.md",
+      "create": "---\nid: CHG-0003\nasset: site:/\nmetric: add-to-cart rate\nbaseline: 3.1% · store analytics export · 2026-11-20\nexpected_effect: +0.1 points (estimate)\nwindow_start: 2026-12-01\nwindow_end: 2026-12-14\npass_rule: at least 3.2% for 14 days\nfail_rule: below 3.0% for 7 days\nrollback: restore the previous colour\napproval: DEC-0003\nstatus: live\n---\n\n# Banner colour\n"
+    }
+  ]
+}

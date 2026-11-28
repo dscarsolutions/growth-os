@@ -1,0 +1,11 @@
+{
+  "check": null,
+  "warn": null,
+  "description": "A sentence that contains the approved claim text is not flagged, even with a guarantee word.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/copy.md",
+      "append": "Free returns within 30 days, guaranteed.\n"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "check": "brief",
+  "description": "A live brief cites an approval DEC that is not in the ledger.",
+  "patches": [
+    {
+      "file": "changes/CHG-0001-homepage-banner/BRIEF.md",
+      "find": "approval: DEC-0003",
+      "replace": "approval: DEC-0042"
+    }
+  ]
+}

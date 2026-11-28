@@ -1,0 +1,11 @@
+{
+  "check": "test-integrity",
+  "description": "The test count fell from 10 to 8 with no reason.",
+  "patches": [
+    {
+      "file": "evidence/artefacts/test-run-2.txt",
+      "find": "# tests 12\n# suites 0\n# pass 12",
+      "replace": "# tests 8\n# suites 0\n# pass 8"
+    }
+  ]
+}
