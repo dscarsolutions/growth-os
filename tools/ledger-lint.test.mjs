@@ -10,9 +10,14 @@ import { GOOD, TODAY, badCases, materialise, rm, runTool, tmp, copyDir } from '.
 const NOW = parseDate(TODAY);
 
 test('good instance ledgers lint clean (append check skipped with a warning outside git)', () => {
-  const f = lintLedger(GOOD, { today: TODAY });
-  assert.deepEqual(f.errors, []);
-  assert.equal(f.warnings.filter((w) => w.check === 'ledger-append-skipped').length, 2);
+  // Copy the fixture out of the framework repo so the check really runs outside git (CI checks out a git repo).
+  const root = tmp();
+  try {
+    copyDir(GOOD, root);
+    const f = lintLedger(root, { today: TODAY });
+    assert.deepEqual(f.errors, []);
+    assert.equal(f.warnings.filter((w) => w.check === 'ledger-append-skipped').length, 2);
+  } finally { rm(root); }
 });
 
 for (const c of badCases().filter((x) => x.check && x.check.startsWith('ledger-'))) {
